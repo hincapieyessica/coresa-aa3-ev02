@@ -1,0 +1,13 @@
+Repositorio del proyecto CORESA - Evidencia GA7-220501096-AA3-EV02
+
+Enlace del repositorio:
+PEGA_AQUI_EL_ENLACE_DE_GITHUB
+
+Aprendiz:
+Yessica Hincapié Londoño
+
+Programa:
+Análisis y Desarrollo de Software
+
+Evidencia:
+GA7-220501096-AA3-EV02 - Módulos de software stand-alone, web y móvil codificados y probados
